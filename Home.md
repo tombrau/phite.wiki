@@ -1,0 +1,3 @@
+#Welcome to the phite wiki!
+
+PHITE is a simple but powerful site framework written in PHP. It came about because I wanted to put together a number of websites, but I wanted to make sure that they were easily maintainable. I use (and love) PostNuke for one of my sites, but its community model was overkill for the other kind of sites I wanted to make. At the same time, I wanted to be able to easily include some code where necessary, so the framework needed to be highly flexible.
